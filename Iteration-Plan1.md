@@ -20,5 +20,5 @@ User can select a poll question, see a list of choices, select a choice, 2. and 
 4. Application passes all unit tests.
 5. All navigation links work correctly.
 6. Application has some CSS styling and text is easy to read.
-7. Application has at least 2 interesting questions. No dumb questions like "What's up?", "How do you feel?".
+7. Application has at least 2 interesting questions.
 8. All code committed to Github on iteration1 branch and merged into master.
